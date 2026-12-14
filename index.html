@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hashir Seafood — Fresh & Bulk Seafood Store</title>
+  <style>
+    :root {
+      --navy: #0b2545;
+      --blue: #134074;
+      --teal: #0e7490;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --wa: #16a34a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    header {
+      background: var(--navy); color: #fff; padding: 14px 18px;
+      position: sticky; top: 0; z-index: 20; display: flex;
+      justify-content: space-between; align-items: center;
+    }
+    .brand { font-size: 1.2rem; font-weight: 700; letter-spacing: 0.3px; }
+    .brand span { color: #38bdf8; }
+    .wa-top {
+      background: var(--wa); color: #fff; text-decoration: none;
+      padding: 8px 12px; border-radius: 8px; font-size: 0.85rem; font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--teal));
+      color: #fff; padding: 28px 18px; text-align: left;
+    }
+    .hero h1 { font-size: 1.55rem; margin-bottom: 8px; }
+    .hero p { font-size: 0.95rem; opacity: 0.92; margin-bottom: 16px; }
+    .hero-box {
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 12px; padding: 14px; margin-bottom: 16px;
+    }
+    .price-big { font-size: 1.4rem; font-weight: 800; color: #fde047; }
+    .btn {
+      display: inline-block; padding: 11px 16px; border-radius: 8px;
+      text-decoration: none; font-weight: 600; font-size: 0.92rem; border: none; cursor: pointer;
+    }
+    .btn-wa { background: var(--wa); color: #fff; width: 100%; text-align: center; }
+    .container { max-width: 960px; margin: 0 auto; padding: 20px 16px; }
+    h2 { font-size: 1.2rem; margin-bottom: 12px; color: var(--navy); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .badge {
+      display: inline-block; background: #e0f2fe; color: #0369a1;
+      font-size: 0.75rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; margin-bottom: 8px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 12px; }
+    .card-price { font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    footer {
+      background: var(--navy); color: #cbd5e1; text-align: center;
+      padding: 20px 16px; margin-top: 28px; font-size: 0.85rem;
+    }
+    footer a { color: #86efac; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Hashir <span>Seafood</span></div>
+    <a class="wa-top" href="https://wa.me/923350557770?text=Assalam-o-Alaikum%20Hashir%20Seafood%2C%20I%20want%20to%20order." target="_blank">WhatsApp: 0335-0557770</a>
+  </header>
+
+  <section class="hero">
+    <div style="max-width: 960px; margin: 0 auto;">
+      <h1>Fresh &amp; Wholesale Seafood — Islamabad &amp; Rawalpindi</h1>
+      <p>Clean cold-chain handling, restaurant &amp; bulk supply, and direct WhatsApp ordering.</p>
+      <div class="hero-box">
+        <div class="badge">Featured Bulk Carton</div>
+        <div><strong>Pangasius Fish Fillet — 10kg Box</strong></div>
+        <div class="price-big">Rs. 16,500 <span style="font-size:0.85rem; font-weight:400; color:#e2e8f0;">(Rs. 1,650 / kg)</span></div>
+      </div>
+      <a class="btn btn-wa" href="https://wa.me/923350557770?text=Assalam-o-Alaikum%2C%20I%20want%20to%20order%20Pangasius%20Fish%2010kg%20Box%20(Rs.%2016%2C500)." target="_blank">
+        Order 10kg Box on WhatsApp (0335-0557770)
+      </a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2>Popular Items</h2>
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge">10kg Carton</span>
+          <h3>Pangasius Fish 10kg Box</h3>
+          <p>Export-style trimmed fillets packed in a 10kg wholesale box for homes, caterers, and restaurants.</p>
+        </div>
+        <div>
+          <div class="card-price">Rs. 16,500</div>
+          <a class="btn btn-wa" href="https://wa.me/923350557770?text=Assalam-o-Alaikum%2C%20please%20share%20details%20for%20Pangasius%20Fish%2010kg%20Box%20(Rs.%2016%2C500)." target="_blank">Order on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">Fresh Catch</span>
+          <h3>Rohu / Rahu Fish</h3>
+          <p>Available in whole cleaned, curry cut, or steaks. Freshly prepared to order.</p>
+        </div>
+        <div>
+          <div class="card-price">Call / WhatsApp for Today's Rate</div>
+          <a class="btn btn-wa" href="https://wa.me/923350557770?text=Assalam-o-Alaikum%2C%20what%20is%20today%27s%20rate%20for%20Rohu%20Fish%3F" target="_blank">Ask Rate on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">Prawns &amp; Seafood</span>
+          <h3>Prawns / Jheenga</h3>
+          <p>Peeled &amp; deveined or shell-on options for home cooking and restaurant menus.</p>
+        </div>
+        <div>
+          <div class="card-price">Call / WhatsApp for Today's Rate</div>
+          <a class="btn btn-wa" href="https://wa.me/923350557770?text=Assalam-o-Alaikum%2C%20what%20is%20today%27s%20rate%20for%20Prawns%20(Jheenga)%3F" target="_blank">Ask Rate on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div><strong>Hashir Seafood</strong> — Islamabad &amp; Rawalpindi</div>
+    <div>WhatsApp / Orders: <a href="https://wa.me/923350557770">0335-0557770</a></div>
+  </footer>
+</body>
+</html>
